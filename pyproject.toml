@@ -1,0 +1,24 @@
+[project]
+name = "EidPy_2025"
+version = "0.1.0"
+description = "A template for EidPy 2025."
+requires-python = ">=3.12"   # oder z. B. ">=3.13,<3.14"
+dependencies = [
+    "ruff",
+ "ipykernel",
+ "requests>=2.32.5",
+]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.ruff]
+line-length = 88
+exclude = ["build", "dist", ".venv"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I"] # pycodestyle, pyflakes, isort
+
+[tool.ruff.format]
+docstring-code-format = true
